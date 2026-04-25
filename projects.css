@@ -1,0 +1,213 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: linear-gradient(135deg, #0f0f0f, #202020);
+  color: white;
+}
+
+/* LOADER */
+#loader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+#loader img {
+  width: 120px;
+  animation: fade 1.5s infinite;
+}
+
+@keyframes fade {
+  0% {opacity: 0.3;}
+  50% {opacity: 1;}
+  100% {opacity: 0.3;}
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  z-index: 10;
+}
+
+.logo {
+  width: 60px;
+  border-radius: 50%;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+nav a:hover {
+  color: #6cff6c;
+}
+
+/* HOME */
+.home {
+  height: 100vh;
+  background: url(/img/background.jpg) center/cover;
+  position: relative;
+}
+
+.home::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+}
+
+.overlay {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+}
+
+.logo-home {
+  width: 180px;
+  border-radius: 50%;
+}
+
+.btn {
+  background: #6cff6c;
+  padding: 10px 20px;
+  color: black;
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+}
+
+/* PROJETOS */
+.projetos {
+  padding: 120px 20px;
+  background: #0a0a0a;
+}
+
+.titulo {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 40px;
+}
+
+/* SCROLL */
+.reels-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+.reels {
+  display: flex;
+  overflow-x: auto;
+  gap: 20px;
+  scroll-behavior: smooth;
+  padding: 20px;
+}
+
+.reels::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+.reel {
+  min-width: 300px;
+  flex: 0 0 auto;
+  transition: 0.3s;
+}
+
+.reel:hover {
+  transform: scale(1.08);
+}
+
+/* INSTAGRAM */
+.instagram-media {
+  width: 100% !important;
+  max-width: 300px !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+}
+
+/* BOTÕES */
+.scroll-btn {
+  position: absolute;
+  z-index: 10;
+  background: rgba(0,0,0,0.7);
+  border: none;
+  color: white;
+  font-size: 30px;
+  padding: 10px 15px;
+  cursor: pointer;
+  border-radius: 50%;
+  transition: 0.3s;
+}
+
+.scroll-btn:hover {
+  background: white;
+  color: black;
+}
+
+.left { left: 10px; }
+.right { right: 10px; }
+
+/* CONTATO */
+.contato {
+  padding: 100px;
+  text-align: center;
+}
+
+/* FOOTER */
+.footer {
+  padding: 60px 20px;
+  text-align: center;
+}
+
+.copy {
+  opacity: 0.5;
+}
+
+.ancora-color {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  text-decoration: none; /* remove sublinhado */
+  margin-top: 40px;
+}
+
+.img-ancora {
+  width: 40px;
+  height: 40px;
+  margin-bottom: 10px;
+}
+
+.ancora-insta {
+  font-size: 16px;
+  color: #fff; /* ou a cor do seu site */
+}
+
+.copy {
+  list-style-type: none;
+  color: white;
+  margin-top: 40px;
+  opacity: 0.5;
+  font-size: 14px;
+}

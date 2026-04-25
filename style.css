@@ -1,0 +1,205 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+  background: linear-gradient(135deg, #0f0f0f, #202020);
+  color: white;
+}
+/* LOADER */
+#loader {
+  position: fixed;
+  width: 100%;
+  height: 100%;
+  background: black;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 999;
+}
+
+#loader img {
+  width: 120px;
+  animation: fade 1.5s infinite;
+}
+
+@keyframes fade {
+  0% {opacity: 0.3;}
+  50% {opacity: 1;}
+  100% {opacity: 0.3;}
+}
+
+/* HEADER */
+header {
+  position: fixed;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  z-index: 10;
+}
+
+.logo {
+  width: 60px;
+  border-radius: 50%;
+}
+
+nav a {
+  color: white;
+  margin-left: 20px;
+  text-decoration: none;
+}
+
+header a:hover {
+  color: #6cff6c;
+}
+
+/* HOME */
+.home {
+  height: 100vh;
+  background-image: url(background.jpg);
+  position: relative;
+}
+
+.home::after {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.6);
+  top: 0;
+  left: 0;
+}
+
+.overlay {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  top: 50%;
+  transform: translateY(-50%);
+  animation: entrar 1s ease;
+}
+
+@keyframes entrar {
+  from {
+    opacity: 0;
+    transform: translateY(-80px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(-50%);
+  }
+}
+
+.logo-home {
+  width: 180px;
+  border-radius: 50%;
+}
+
+.btn {
+  background: #6cff6c;
+  padding: 10px 20px;
+  color: black;
+  display: inline-block;
+  margin-top: 15px;
+  text-decoration: none;
+}
+
+/* PROJETOS */
+.projetos {
+  padding: 100px 20px;
+  text-align: center;
+}
+
+.grid {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+  margin-top: 30px;
+  flex-wrap: wrap;
+}
+
+.grid img {
+  width: 250px;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.grid img:hover {
+  transform: scale(1.05);
+}
+
+/* CONTATO */
+.contato {
+  padding: 100px;
+  text-align: center;
+}
+
+/* ANIMAÇÃO GLOBAL */
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.fade-in {
+  animation: fadeIn 2s ease-in-out;
+}
+
+
+/* FOOTER */
+
+.footer {
+  background: linear-gradient(135deg, #0f0f0f, #202020);
+  padding: 60px 20px;
+  text-align: center;
+}
+
+
+.copy {
+  margin-top: 40px;
+  opacity: 0.5;
+  font-size: 14px;
+}
+
+/* WRAPPER */
+.reels-wrapper {
+  position: relative;
+  display: flex;
+  align-items: center;
+}
+
+/* SCROLL HORIZONTAL */
+.reels {
+  display: flex;
+  overflow-x: auto;
+  scroll-behavior: smooth;
+  gap: 20px;
+  padding: 20px;
+}
+
+.reels::-webkit-scrollbar {
+  display: none;
+}
+
+/* CARD */
+.reel {
+  min-width: 300px;
+  flex: 0 0 auto;
+  transition: transform 0.3s ease;
+}
+
+.reel:hover {
+  transform: scale(1.05);
+}
+
+/* INSTAGRAM EMBED */
+.instagram-media {
+  width: 100% !important;
+  max-width: 300px !important;
+  border-radius: 12px !important;
+  overflow: hidden !important;
+}
